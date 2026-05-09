@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Data files (too large for git)
+data/
+train_data/
+*.parquet
+*.pq
+*.zip
+
+# Outputs
+submissions/
+metrics/
+.cursor/
